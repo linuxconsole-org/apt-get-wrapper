@@ -1,9 +1,7 @@
 #!/bin/bash
 
-APTGET=$PWD/$0
-UBUNTU=plucky
-UBUNTU=jammy
-DEBIAN=trixie
+# APTGET=$PWD/$0
+APTGET=$0
 
 function ask_question()
 {
