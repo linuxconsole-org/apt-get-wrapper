@@ -25,4 +25,4 @@ clean:
 	rm -fR ${HOME}/.local/*
 
 list.txt:
-	docker-compose up
+	docker compose up -d
