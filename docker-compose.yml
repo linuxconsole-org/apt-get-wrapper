@@ -5,3 +5,9 @@ services:
          - ./:/tmp
         entrypoint: /bin/bash /tmp/extract.sh
            #        entrypoint: tail -f /dev/null
+    extract-deb-url-trixie:
+        build: trixie
+        volumes:
+         - ./:/tmp
+        entrypoint: /bin/bash /tmp/extract-trixie.sh
+           #        entrypoint: tail -f /dev/null

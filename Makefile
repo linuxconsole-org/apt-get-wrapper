@@ -26,3 +26,6 @@ clean:
 
 list.txt:
 	docker compose up -d
+
+list-trixe.txt:
+	docker compose up extract-deb-url-trixie
