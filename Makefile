@@ -17,6 +17,7 @@ test-nmap:
 	QUIET=ON ${PWD}/bin/apt-get install libpcap0.8
 	QUIET=ON ${PWD}/bin/apt-get install liblinear4
 	QUIET=ON ${PWD}/bin/apt-get install nmap
+	QUIET=ON ${PWD}/bin/apt-get install liblua5.3-0
 	PATH=${PATH}:${HOME}/.local/usr/bin LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:${HOME}/.local/usr/lib/x86_64-linux-gnu/blas/:${HOME}/.local/lib/x86_64-linux-gnu:${HOME}/.local/usr/lib/x86_64-linux-gnu: ${HOME}/.local/usr/bin/nmap --version
 	PATH=${PATH}:${HOME}/.local/usr/bin LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:${HOME}/.local/usr/lib/x86_64-linux-gnu/blas/:${HOME}/.local/lib/x86_64-linux-gnu:${HOME}/.local/usr/lib/x86_64-linux-gnu: ${HOME}/.local/usr/bin/nmap  -sn 192.168.1.0/24
 
